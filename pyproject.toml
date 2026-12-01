@@ -37,7 +37,6 @@ classifiers = [
 
 dependencies = [
     "packaging>=24.0",
-    "rich>=13.0"
 ]
 
 [project.urls]
