@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here.
 
-## [Unreleased]
+## [0.1.0] - 2026-12-01
 
 ### Fixed
 - **Upgrade was silently reverted:** `pytest` was installed after the candidate
