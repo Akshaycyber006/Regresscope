@@ -90,7 +90,6 @@ This makes it usable in CI: a non-zero exit fails the build.
 
 - Python 3.11+
 - Packaging
-- Rich
 - pytest
 - setuptools
 
