@@ -11,14 +11,8 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "AKSHAYKRISHNA S", email = "akshaykrishna1225@gmail.com"}]
-
-urls = {
-    Homepage = "https://github.com/Akshaycyber006/Regresscope",
-    Repository = "https://github.com/Akshaycyber006/Regresscope",
-    Issues = "https://github.com/Akshaycyber006/Regresscope/issues",
-    Changelog = "https://github.com/Akshaycyber006/Regresscope/blob/main/CHANGELOG.md"
-}
+authors = [{ name = "AKSHAYKRISHNA S", email = "akshaykrishna1225@gmail.com" }]
+maintainers = [{ name = "AKSHAYKRISHNA S", email = "akshaykrishna1225@gmail.com" }]
 
 keywords = [
     "python",
@@ -28,6 +22,7 @@ keywords = [
     "software-quality",
     "testing"
 ]
+
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
@@ -39,10 +34,17 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Operating System :: OS Independent"
 ]
+
 dependencies = [
     "packaging>=24.0",
     "rich>=13.0"
 ]
+
+[project.urls]
+Homepage = "https://github.com/Akshaycyber006/Regresscope"
+Repository = "https://github.com/Akshaycyber006/Regresscope"
+Issues = "https://github.com/Akshaycyber006/Regresscope/issues"
+Changelog = "https://github.com/Akshaycyber006/Regresscope/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = [
